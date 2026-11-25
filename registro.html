@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CuadraYa! — Crear cuenta</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="registro.css">
+</head>
+<body>
+
+  <main class="acceso">
+    <section class="acceso__izquierda">
+      <div class="promo">
+        <h1 class="promo__titulo">Tu tiempo libre es valioso</h1>
+        <p class="promo__texto">
+          Regístrate hoy, invita a tu círculo de amigos y deja que la tecnología encuentre el momento ideal de reunión por ti.
+        </p>
+        <div class="promo__recuadro"></div>
+      </div>
+    </section>
+
+    <section class="acceso__derecha">
+      <div class="registro">
+        <div class="marca">
+          <span class="marca__punto"></span>
+          <span class="marca__nombre">Burbujas</span>
+        </div>
+
+        <h2 class="registro__titulo">Crea tu cuenta</h2>
+        <p class="registro__subtitulo">Comienza a armar planes coordinados en segundos.</p>
+
+        <form class="formulario" action="inicio.html" method="get">
+          <div class="campo">
+            <label class="campo__etiqueta" for="nombre">Nombre completo</label>
+            <input class="campo__input" type="text" id="nombre" name="nombre" placeholder="Juanes Pérez" required>
+          </div>
+
+          <div class="campo">
+            <label class="campo__etiqueta" for="correo">Correo electrónico</label>
+            <input class="campo__input" type="email" id="correo" name="correo" placeholder="nombre@correo.com" required>
+          </div>
+
+          <div class="campo">
+            <label class="campo__etiqueta" for="clave">Contraseña</label>
+            <div class="campo__caja-clave">
+              <input class="campo__input campo__input--con-icono" type="password" id="clave" name="clave" placeholder="Crear contraseña" required>
+              <span class="campo__ojito">◉</span>
+            </div>
+          </div>
+
+          <div class="campo">
+            <label class="campo__etiqueta" for="confirmar">Confirmar contraseña</label>
+            <div class="campo__caja-clave">
+              <input class="campo__input campo__input--con-icono" type="password" id="confirmar" name="confirmar" placeholder="Repetir contraseña" required>
+              <span class="campo__ojito">◉</span>
+            </div>
+          </div>
+
+          <button class="boton boton--primario" type="submit">Crear cuenta</button>
+        </form>
+
+        <p class="registro__pie">
+          ¿Ya tienes una cuenta? <a class="registro__enlace" href="index.html">Iniciar sesión</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>

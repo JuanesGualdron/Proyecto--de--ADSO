@@ -1,0 +1,22 @@
+:root {
+--color-verde: #4d6141;
+--color-verde-oscuro: #3d4d33;
+--color-verde-caja: #627557;
+--color-blanco: #ffffff;
+--color-texto: #1e241b;
+--color-gris: #6c7369;
+--color-gris-icono: #9aa198;
+--color-borde: #dcdfd9;
+
+  /* Colores de error */
+--color-rojo: #d93848;
+--color-rojo-fondo: #fff5f6;
+--color-rojo-borde: #f3a6ae;
+
+  /* Tipografía y bordes */
+--fuente: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+--radio-campo: 8px;
+--radio-caja: 14px;
+--radio-boton: 999px;
+}
+

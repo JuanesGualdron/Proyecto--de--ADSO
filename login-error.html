@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CuadraYa! — Error al iniciar sesión</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="login-error.css">
+</head>
+<body>
+
+  <main class="acceso">
+    <section class="acceso__izquierda">
+      <div class="promo">
+        <h1 class="promo__titulo">Mantén a tus grupos conectados</h1>
+        <p class="promo__texto">
+          La forma más simple de encontrar tiempo libre compartido y planear el próximo encuentro sin complicaciones.
+        </p>
+        <div class="promo__recuadro"></div>
+      </div>
+    </section>
+
+    <section class="acceso__derecha">
+      <div class="sesion">
+        <div class="marca">
+          <span class="marca__punto"></span>
+          <span class="marca__nombre">Burbujas</span>
+        </div>
+
+        <h2 class="sesion__titulo">¡Hola de nuevo!</h2>
+        <p class="sesion__subtitulo">Ingresa tus datos para acceder a tus burbujas.</p>
+
+        <div class="alerta alerta--error">
+          <span class="alerta__icono">!</span>
+          <p class="alerta__texto">El correo o la contraseña son incorrectos. Inténtalo de nuevo.</p>
+        </div>
+
+        <form class="formulario" action="inicio.html" method="get">
+          <div class="campo">
+            <label class="campo__etiqueta" for="correo-error">Correo electrónico</label>
+            <input class="campo__input campo__input--error" type="email" id="correo-error" name="correo" value="juanes@parche.com" required>
+          </div>
+
+          <div class="campo">
+            <label class="campo__etiqueta" for="clave-error">Contraseña</label>
+            <div class="campo__caja-clave">
+              <input class="campo__input campo__input--con-icono" type="password" id="clave-error" name="clave" value="secreto123" required>
+              <a class="campo__ojito" href="index.html" title="Volver al inicio de sesión normal">◉</a>
+            </div>
+          </div>
+
+          <a class="formulario__olvido" href="#">¿Olvidaste tu contraseña?</a>
+
+          <button class="boton boton--primario" type="submit">Iniciar sesión</button>
+        </form>
+
+        <p class="sesion__pie">
+          ¿No tienes una cuenta? <a class="sesion__enlace" href="registro.html">Crear cuenta</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
