@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CuadraYa! — Inicio</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="css/inicio.css">
+</head>
+<body>
+
+  <!-- Barra superior -->
+  <header class="barra-superior">
+    <a class="marca" href="inicio.html">
+      <span class="marca__punto"></span>
+      <span class="marca__nombre">Burbujas</span>
+    </a>
+
+    <div class="buscador">
+      <span class="buscador__icono" aria-hidden="true"></span>
+      <input class="buscador__input" type="search" placeholder="Buscar amigos, planes, burbujas..." aria-label="Buscar amigos, planes o burbujas">
+    </div>
+
+    <div class="acciones-usuario">
+      <button class="acciones-usuario__icono" type="button" title="Notificaciones" aria-label="Notificaciones">🔔</button>
+      <button class="acciones-usuario__icono" type="button" title="Mensajes" aria-label="Mensajes">💬</button>
+
+      <div class="perfil-mini">
+        <span class="perfil-mini__avatar"></span>
+        <span class="perfil-mini__nombre">Juanes</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Cuerpo principal (Aside + Contenido) -->
+  <div class="contenedor-app">
+    <aside class="panel-lateral">
+      <div class="panel-lateral__grupo">
+        <p class="panel-lateral__etiqueta">BURBUJA ACTIVA</p>
+        <div class="burbuja-estado">
+          <div class="burbuja-estado__icono">B</div>
+          <div class="burbuja-estado__info">
+            <p class="burbuja-estado__titulo">Ninguna seleccionada</p>
+            <p class="burbuja-estado__detalle">0 integrantes</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel-lateral__grupo">
+        <p class="panel-lateral__etiqueta">INTEGRANTES</p>
+        <p class="panel-lateral__vacio">No hay integrantes</p>
+      </div>
+
+      <hr class="panel-lateral__divisor">
+
+      <div class="panel-lateral__acciones">
+        <a class="boton boton--primario" href="unirse-burbuja.html">Unirme a una burbuja</a>
+        <a class="boton boton--secundario" href="crear-burbuja.html">Nueva burbuja</a>
+      </div>
+    </aside>
+
+    <main class="zona-principal">
+      <section class="tarjeta-vacia">
+        <div class="tarjeta-vacia__circulo" aria-hidden="true"></div>
+        <h1 class="tarjeta-vacia__titulo">Aún no tienes burbujas creadas</h1>
+        <p class="tarjeta-vacia__texto">
+          Crea tu primera burbuja para sincronizar tu disponibilidad, compartir calendarios y planear el próximo gran encuentro con tus amigos sin rodeos.
+        </p>
+
+        <div class="tarjeta-vacia__botones">
+          <a class="boton boton--primario" href="crear-burbuja.html">Crear mi primera burbuja</a>
+          <a class="boton boton--secundario" href="unirse-burbuja.html">Unirme a una burbuja</a>
+        </div>
+      </section>
+    </main>
+  </div>
+
+</body>
+</html>

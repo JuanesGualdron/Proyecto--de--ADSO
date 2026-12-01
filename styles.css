@@ -18,5 +18,26 @@
 --radio-campo: 8px;
 --radio-caja: 14px;
 --radio-boton: 999px;
+
+/* Fondos suaves para vistas internas (nuevo) */
+  --color-fondo-app: #f3f5f1;
+  --color-verde-suave: #e4e9e1;
+  --color-gris-claro: #f6f7f5;
+
+/* =========================================
+   TRANSICIÓN SUAVE ENTRE PÁGINAS HTML
+   ========================================= */
+@view-transition {
+  navigation: auto;
 }
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 0.25s;
+  animation-timing-function: ease-in-out;
+}
+
+}
+
+
 
