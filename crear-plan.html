@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CuadraYa! — Añadir nuevo plan</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="CSS/crear-plan.css">
+</head>
+<body>
+
+  <!-- Barra superior -->
+  <header class="barra-superior">
+    <a class="marca" href="mis-burbujas.html">
+      <span class="marca__punto"></span>
+      <span class="marca__nombre">Burbujas</span>
+    </a>
+
+    <div class="acciones-usuario">
+      <a class="acciones-usuario__icono" href="burbuja.html#pestana-notificaciones" title="Notificaciones" aria-label="Notificaciones">🔔</a>
+      <a class="acciones-usuario__icono" href="burbuja.html#pestana-chat" title="Chat" aria-label="Chat">💬</a>
+
+      <a class="perfil-mini" href="perfil.html">
+        <span class="perfil-mini__avatar"></span>
+        <span class="perfil-mini__nombre">Juanes</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Contenido principal -->
+  <main class="contenedor-crear-plan">
+    <div class="fila-volver">
+      <a class="enlace-volver" href="burbuja.html">← Volver a la burbuja</a>
+    </div>
+
+    <div class="columnas-crear-plan">
+      <!-- Columna principal: Formulario del plan -->
+      <section class="columna-formulario" aria-label="Datos del nuevo plan">
+        <header class="encabezado-tarjeta">
+          <h1 class="encabezado-tarjeta__titulo">Añadir nuevo plan</h1>
+          <p class="encabezado-tarjeta__subtitulo">
+            Define cuándo, dónde y de qué trata el parche en <strong>Los chicos de los 70s</strong>.
+          </p>
+        </header>
+
+        <form id="form-nuevo-plan" class="formulario-plan" action="plan.html" method="get">
+          <div class="campo">
+            <label class="campo__etiqueta" for="titulo-plan">Nombre del plan</label>
+            <input
+              class="campo__input"
+              type="text"
+              id="titulo-plan"
+              name="titulo"
+              placeholder="Ej. Cine en casa de Juan, Pizza &amp; Polas..."
+              required
+            >
+          </div>
+
+          <div class="fila-campos">
+            <div class="campo campo--mitad">
+              <label class="campo__etiqueta" for="fecha-plan">Fecha</label>
+              <input
+                class="campo__input"
+                type="date"
+                id="fecha-plan"
+                name="fecha"
+                value="2026-09-18"
+                required
+              >
+            </div>
+
+            <div class="campo campo--mitad">
+              <label class="campo__etiqueta" for="hora-plan">Hora</label>
+              <input
+                class="campo__input"
+                type="time"
+                id="hora-plan"
+                name="hora"
+                value="19:00"
+                required
+              >
+            </div>
+          </div>
+
+          <div class="campo">
+            <label class="campo__etiqueta" for="lugar-plan">Lugar</label>
+            <input
+              class="campo__input"
+              type="text"
+              id="lugar-plan"
+              name="lugar"
+              placeholder="Ej. Casa de Juan — Cabecera"
+              required
+            >
+          </div>
+
+          <div class="campo">
+            <label class="campo__etiqueta" for="notas-plan">Notas o detalles</label>
+            <textarea
+              class="campo__textarea"
+              id="notas-plan"
+              name="notas"
+              rows="3"
+              placeholder="Ej. Llevar crispetas o bebidas; confirmar antes del jueves."
+            ></textarea>
+          </div>
+        </form>
+      </section>
+
+      <!-- Columna lateral: Burbuja, respuesta inicial y envío -->
+      <aside class="columna-lateral" aria-label="Confirmación inicial">
+        <section class="tarjeta-lateral">
+          <p class="tarjeta-lateral__etiqueta">BURBUJA</p>
+          <div class="burbuja-resumen">
+            <span class="burbuja-resumen__sigla">70</span>
+            <div>
+              <h2 class="burbuja-resumen__nombre">Los chicos de los 70s</h2>
+              <p class="burbuja-resumen__meta">4 integrantes</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="tarjeta-lateral">
+          <h2 class="tarjeta-lateral__titulo">Tu respuesta inicial</h2>
+
+          <div class="opciones-respuesta">
+            <label class="opcion-respuesta">
+              <input class="opcion-respuesta__radio" type="radio" name="respuesta" value="voy" form="form-nuevo-plan" checked>
+              <span class="opcion-respuesta__caja">✓ Voy</span>
+            </label>
+
+            <label class="opcion-respuesta">
+              <input class="opcion-respuesta__radio" type="radio" name="respuesta" value="tal-vez" form="form-nuevo-plan">
+              <span class="opcion-respuesta__caja">? Tal vez</span>
+            </label>
+
+            <label class="opcion-respuesta">
+              <input class="opcion-respuesta__radio" type="radio" name="respuesta" value="no-voy" form="form-nuevo-plan">
+              <span class="opcion-respuesta__caja">✕ No voy</span>
+            </label>
+          </div>
+        </section>
+
+        <div class="acciones-envio">
+          <button class="boton boton--primario" type="submit" form="form-nuevo-plan">Crear plan</button>
+          <a class="boton boton--secundario" href="burbuja.html">Cancelar</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+</body>
+</html>

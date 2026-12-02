@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CuadraYa! — Mi Perfil</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="CSS/perfil.css">
+</head>
+<body>
+
+  <!-- Barra superior -->
+  <header class="barra-superior">
+    <a class="marca" href="mis-burbujas.html">
+      <span class="marca__punto"></span>
+      <span class="marca__nombre">Burbujas</span>
+    </a>
+
+    <div class="acciones-usuario">
+      <a class="acciones-usuario__icono" href="burbuja.html#pestana-notificaciones" title="Notificaciones" aria-label="Notificaciones">🔔</a>
+      <a class="acciones-usuario__icono" href="burbuja.html#pestana-chat" title="Chat" aria-label="Chat">💬</a>
+
+      <a class="perfil-mini" href="perfil.html">
+        <span class="perfil-mini__avatar"></span>
+        <span class="perfil-mini__nombre">Juanes</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Contenido principal -->
+  <main class="contenedor-perfil">
+    <div class="fila-volver">
+      <a class="enlace-volver" href="burbuja.html">← Volver al Dashboard</a>
+    </div>
+
+    <section class="tarjeta-perfil" aria-label="Configuración de perfil">
+      <h1 class="tarjeta-perfil__titulo">Mi Perfil</h1>
+
+      <!-- Foto de perfil -->
+      <div class="bloque-foto">
+        <span class="bloque-foto__avatar" aria-hidden="true"></span>
+        <div class="bloque-foto__controles">
+          <p class="bloque-foto__etiqueta">Foto de perfil</p>
+          <div class="bloque-foto__fila">
+            <button class="boton boton--contorno" type="button">Cambiar imagen</button>
+            <span class="bloque-foto__formato">PNG o JPG hasta 5MB</span>
+          </div>
+        </div>
+      </div>
+
+      <hr class="tarjeta-perfil__divisor">
+
+      <!-- Formulario -->
+      <form class="formulario-perfil" action="burbuja.html" method="get">
+        <div class="campo">
+          <label class="campo__etiqueta" for="nombre-usuario">Nombre de usuario</label>
+          <input
+            class="campo__input"
+            type="text"
+            id="nombre-usuario"
+            name="usuario"
+            value="Juanes"
+            required
+          >
+        </div>
+
+        <div class="campo">
+          <label class="campo__etiqueta" for="correo-usuario">Correo electrónico institucional / personal</label>
+          <input
+            class="campo__input"
+            type="email"
+            id="correo-usuario"
+            name="correo"
+            value="juanes@parche.com"
+            required
+          >
+        </div>
+
+        <div class="campo">
+          <span class="campo__etiqueta">Estado de Disponibilidad General</span>
+
+          <div class="estados-disponibilidad">
+            <label class="estado-opcion">
+              <input class="estado-opcion__radio" type="radio" name="disponibilidad" value="disponible" checked>
+              <span class="estado-opcion__caja">
+                <span class="estado-opcion__punto estado-opcion__punto--libre" aria-hidden="true"></span>
+                <span>Disponible</span>
+              </span>
+            </label>
+
+            <label class="estado-opcion">
+              <input class="estado-opcion__radio" type="radio" name="disponibilidad" value="ocupado">
+              <span class="estado-opcion__caja">
+                <span class="estado-opcion__punto estado-opcion__punto--ocupado" aria-hidden="true"></span>
+                <span>Ocupado</span>
+              </span>
+            </label>
+
+            <label class="estado-opcion">
+              <input class="estado-opcion__radio" type="radio" name="disponibilidad" value="oculto">
+              <span class="estado-opcion__caja">
+                <span class="estado-opcion__punto estado-opcion__punto--oculto" aria-hidden="true"></span>
+                <span>Oculto</span>
+              </span>
+            </label>
+          </div>
+        </div>
+
+        <hr class="tarjeta-perfil__divisor">
+
+        <div class="formulario-perfil__pie">
+          <a class="enlace-cambiar-burbuja" href="mis-burbujas.html">Cambiar de burbuja</a>
+          <button class="boton boton--primario" type="submit">Guardar cambios</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+</body>
+</html>
