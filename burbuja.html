@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CuadraYa! — Los chicos de los 70s</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="css/burbuja.css">
+</head>
+<body>
+
+  <!-- Barra superior -->
+  <header class="barra-superior">
+    <a class="marca" href="inicio.html">
+      <span class="marca__punto"></span>
+      <span class="marca__nombre">Burbujas</span>
+    </a>
+
+    <div class="buscador">
+      <span class="buscador__icono" aria-hidden="true"></span>
+      <input class="buscador__input" type="search" placeholder="Buscar amigos, planes, burbujas..." aria-label="Buscar amigos, planes o burbujas">
+    </div>
+
+    <div class="acciones-usuario">
+      <a class="acciones-usuario__icono" href="#pestana-notificaciones" title="Notificaciones" aria-label="Notificaciones">🔔</a>
+      <a class="acciones-usuario__icono" href="#pestana-chat" title="Chat de la burbuja" aria-label="Chat de la burbuja">💬</a>
+
+      <div class="perfil-mini">
+        <span class="perfil-mini__avatar"></span>
+        <span class="perfil-mini__nombre">Juanes</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Cuerpo principal (Aside izquierdo + Calendario central + Panel derecho de pestañas) -->
+  <div class="contenedor-dashboard">
+
+    <!-- Panel lateral izquierdo -->
+    <aside class="panel-izquierdo">
+      <div class="panel-izquierdo__bloque">
+        <p class="panel-izquierdo__etiqueta">BURBUJA ACTIVA</p>
+        <div class="burbuja-activa">
+          <div class="burbuja-activa__sigla">70</div>
+          <div class="burbuja-activa__datos">
+            <h1 class="burbuja-activa__nombre">Los chicos de los 70s</h1>
+            <p class="burbuja-activa__cantidad">4 integrantes</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel-izquierdo__bloque">
+        <p class="panel-izquierdo__etiqueta">INTEGRANTES</p>
+        <ul class="lista-integrantes">
+          <li class="integrante">
+            <span class="integrante__izquierda">
+              <span class="integrante__avatar"></span>
+              <span class="integrante__nombre">Juanes (Tú)</span>
+            </span>
+            <span class="integrante__rol">ADM</span>
+          </li>
+          <li class="integrante">
+            <span class="integrante__izquierda">
+              <span class="integrante__avatar"></span>
+              <span class="integrante__nombre">Santi_98</span>
+            </span>
+          </li>
+          <li class="integrante">
+            <span class="integrante__izquierda">
+              <span class="integrante__avatar"></span>
+              <span class="integrante__nombre">Clara_M</span>
+            </span>
+          </li>
+          <li class="integrante">
+            <span class="integrante__izquierda">
+              <span class="integrante__avatar"></span>
+              <span class="integrante__nombre">Mateo_D</span>
+            </span>
+          </li>
+        </ul>
+      </div>
+
+      <hr class="panel-izquierdo__divisor">
+
+      <div class="panel-izquierdo__acciones">
+        <a class="boton boton--primario" href="#nuevo-plan">Añadir nuevo plan</a>
+        <a class="boton boton--secundario" href="crear-burbuja.html">Nueva burbuja</a>
+      </div>
+    </aside>
+
+    <!-- Zona central: Calendario siempre visible + Resumen -->
+    <main class="zona-calendario">
+      <section class="tarjeta-calendario" aria-label="Calendario de disponibilidad">
+        <header class="encabezado-mes">
+          <div class="encabezado-mes__controles">
+            <h2 class="encabezado-mes__titulo">Septiembre 2026</h2>
+            <div class="paginacion-mes">
+              <button class="paginacion-mes__boton" type="button" aria-label="Mes anterior">&lt;</button>
+              <button class="paginacion-mes__boton" type="button" aria-label="Mes siguiente">&gt;</button>
+            </div>
+          </div>
+
+          <ul class="leyenda">
+            <li class="leyenda__item">
+              <span class="leyenda__punto leyenda__punto--libre"></span>
+              <span>Disponible</span>
+            </li>
+            <li class="leyenda__item">
+              <span class="leyenda__punto leyenda__punto--ocupado"></span>
+              <span>Ocupado</span>
+            </li>
+            <li class="leyenda__item">
+              <span class="leyenda__punto leyenda__punto--no-disp"></span>
+              <span>No disponible</span>
+            </li>
+          </ul>
+        </header>
+
+        <div class="dias-semana" aria-hidden="true">
+          <span class="dias-semana__nombre">Lun</span>
+          <span class="dias-semana__nombre">Mar</span>
+          <span class="dias-semana__nombre">Mié</span>
+          <span class="dias-semana__nombre">Jue</span>
+          <span class="dias-semana__nombre">Vie</span>
+          <span class="dias-semana__nombre">Sáb</span>
+          <span class="dias-semana__nombre">Dom</span>
+        </div>
+
+        <!-- Septiembre 2026 comienza en martes: 1 celda vacía el lunes -->
+        <div class="grilla-dias">
+          <span class="dia dia--vacio" aria-hidden="true"></span>
+
+          <div class="dia"><span class="dia__numero">1</span><span class="estado estado--no-disp"></span></div>
+          <div class="dia"><span class="dia__numero">2</span><span class="estado estado--ocupado"></span></div>
+          <div class="dia"><span class="dia__numero">3</span><span class="estado estado--no-disp"></span></div>
+          <div class="dia"><span class="dia__numero">4</span><span class="estado estado--libre"></span></div>
+          <div class="dia"><span class="dia__numero">5</span><span class="estado estado--ocupado"></span></div>
+          <div class="dia"><span class="dia__numero">6</span><span class="estado estado--no-disp"></span></div>
+          <div class="dia"><span class="dia__numero">7</span><span class="estado estado--no-disp"></span></div>
+          <div class="dia"><span class="dia__numero">8</span><span class="estado estado--libre"></span></div>
+          <div class="dia"><span class="dia__numero">9</span><span class="estado estado--ocupado"></span></div>
+          <div class="dia"><span class="dia__numero">10</span><span class="estado estado--no-disp"></span></div>
+          <div class="dia"><span class="dia__numero">11</span><span class="estado estado--no-disp"></span></div>
+          <div class="dia"><span class="dia__numero">12</span><span class="estado estado--libre"></span></div>
+          <div class="dia"><span class="dia__numero">13</span><span class="estado estado--no-disp"></span></div>
+          <div class="dia"><span class="dia__numero">14</span><span class="estado estado--no-disp"></span></div>
+          <div class="dia"><span class="dia__numero">15</span><span class="estado estado--libre"></span></div>
+          <div class="dia"><span class="dia__numero">16</span><span class="estado estado--ocupado"></span></div>
+          <div class="dia"><span class="dia__numero">17</span><span class="estado estado--no-disp"></span></div>
+          <div class="dia"><span class="dia__numero">18</span><span class="estado estado--libre"></span></div>
+          <div class="dia"><span class="dia__numero">19</span><span class="estado estado--ocupado"></span></div>
+          <div class="dia"><span class="dia__numero">20</span><span class="estado estado--no-disp"></span></div>
+          <div class="dia"><span class="dia__numero">21</span><span class="estado estado--no-disp"></span></div>
+          <div class="dia"><span class="dia__numero">22</span><span class="estado estado--libre"></span></div>
+          <div class="dia"><span class="dia__numero">23</span><span class="estado estado--ocupado"></span></div>
+          <div class="dia"><span class="dia__numero">24</span><span class="estado estado--no-disp"></span></div>
+          <div class="dia"><span class="dia__numero">25</span><span class="estado estado--libre"></span></div>
+          <div class="dia"><span class="dia__numero">26</span><span class="estado estado--ocupado"></span></div>
+          <div class="dia"><span class="dia__numero">27</span><span class="estado estado--no-disp"></span></div>
+          <div class="dia"><span class="dia__numero">28</span><span class="estado estado--no-disp"></span></div>
+          <div class="dia"><span class="dia__numero">29</span><span class="estado estado--libre"></span></div>
+          <div class="dia"><span class="dia__numero">30</span><span class="estado estado--ocupado"></span></div>
+        </div>
+      </section>
+
+      <!-- Tarjetas inferiores de coincidencia y próximo parche -->
+      <section class="resumen-inferior" aria-label="Resumen de planes y disponibilidad">
+        <article class="tarjeta-resumen">
+          <span class="tarjeta-resumen__icono tarjeta-resumen__icono--verde" aria-hidden="true">✓</span>
+          <div class="tarjeta-resumen__texto">
+            <h3 class="tarjeta-resumen__titulo">Próxima coincidencia libre</h3>
+            <p class="tarjeta-resumen__detalle">Viernes 18 de Septiembre — Todo el grupo disponible</p>
+          </div>
+        </article>
+
+        <article class="tarjeta-resumen">
+          <span class="tarjeta-resumen__icono tarjeta-resumen__icono--ambar" aria-hidden="true">📅</span>
+          <div class="tarjeta-resumen__texto">
+            <h3 class="tarjeta-resumen__titulo">Próximo parche programado</h3>
+            <p class="tarjeta-resumen__detalle">18.09.2026 — Pizza &amp; Polas en casa de Clara</p>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <!-- Panel derecho con pestañas (Chat / Notificaciones / Historial) -->
+    <aside class="panel-derecho" aria-label="Panel lateral de la burbuja">
+      <input class="pestana-radio" type="radio" name="pestana-burbuja" id="tab-chat" checked>
+      <input class="pestana-radio" type="radio" name="pestana-burbuja" id="tab-notificaciones">
+      <input class="pestana-radio" type="radio" name="pestana-burbuja" id="tab-historial">
+
+      <div class="pestanas-barra" role="tablist">
+        <label class="pestanas-barra__item" for="tab-chat" id="pestana-chat">Chat</label>
+        <label class="pestanas-barra__item" for="tab-notificaciones" id="pestana-notificaciones">Avisos</label>
+        <label class="pestanas-barra__item" for="tab-historial" id="pestana-historial">Historial</label>
+      </div>
+
+      <!-- Pestaña 1: Chat de la burbuja -->
+      <div class="contenido-pestana contenido-pestana--chat">
+        <div class="cabecera-panel-verde">
+          <p class="cabecera-panel-verde__titulo">Chat de la burbuja</p>
+          <p class="cabecera-panel-verde__sub">Los chicos de los 70s • 4 activos</p>
+        </div>
+
+        <div class="mensajes-lista">
+          <div class="mensaje">
+            <span class="mensaje__autor">Clara_M</span>
+            <p class="mensaje__burbuja">El viernes 18 quedamos libres todos, ¿confirmamos pizza en mi casa?</p>
+          </div>
+
+          <div class="mensaje">
+            <span class="mensaje__autor">Santi_98</span>
+            <p class="mensaje__burbuja">Yo llego tipo 6:30 PM sin falta.</p>
+          </div>
+
+          <div class="mensaje mensaje--propio">
+            <span class="mensaje__autor">Juanes (Tú)</span>
+            <p class="mensaje__burbuja">Listo, ya quedó marcado en el calendario.</p>
+          </div>
+        </div>
+
+        <form class="envio-mensaje" action="#" method="get">
+          <input class="envio-mensaje__input" type="text" placeholder="Escribe un mensaje..." aria-label="Escribe un mensaje">
+          <button class="envio-mensaje__boton" type="submit" aria-label="Enviar mensaje">➤</button>
+        </form>
+      </div>
+
+      <!-- Pestaña 2: Notificaciones -->
+      <div class="contenido-pestana contenido-pestana--avisos">
+        <div class="cabecera-panel">
+          <h2 class="cabecera-panel__titulo">Notificaciones</h2>
+          <span class="cabecera-panel__contador">3 nuevas</span>
+        </div>
+
+        <ul class="lista-avisos">
+          <li class="aviso">
+            <span class="aviso__punto aviso__punto--libre"></span>
+            <div class="aviso__texto">
+              <p class="aviso__titulo">Coincidencia del grupo el 18 de Septiembre</p>
+              <p class="aviso__hora">Hoy • Disponibilidad cruzada</p>
+            </div>
+          </li>
+
+          <li class="aviso">
+            <span class="aviso__punto aviso__punto--ocupado"></span>
+            <div class="aviso__texto">
+              <p class="aviso__titulo">Mateo_D actualizó su estado al 19 de Septiembre</p>
+              <p class="aviso__hora">Ayer • Calendario</p>
+            </div>
+          </li>
+
+          <li class="aviso">
+            <span class="aviso__punto aviso__punto--libre"></span>
+            <div class="aviso__texto">
+              <p class="aviso__titulo">Clara_M propuso Pizza &amp; Polas</p>
+              <p class="aviso__hora">Hace 2 días • Planes</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Pestaña 3: Historial de planes -->
+      <div class="contenido-pestana contenido-pestana--historial">
+        <div class="cabecera-panel">
+          <h2 class="cabecera-panel__titulo">Historial de planes</h2>
+          <span class="cabecera-panel__contador">2 planes</span>
+        </div>
+
+        <ul class="lista-historial">
+          <li class="item-historial">
+            <div class="item-historial__fila">
+              <strong class="item-historial__nombre">Pizza &amp; Polas</strong>
+              <span class="item-historial__estado item-historial__estado--programado">Programado</span>
+            </div>
+            <p class="item-historial__meta">18.09.2026 • Casa de Clara</p>
+          </li>
+
+          <li class="item-historial">
+            <div class="item-historial__fila">
+              <strong class="item-historial__nombre">Tarde de arcade y café</strong>
+              <span class="item-historial__estado item-historial__estado--realizado">Realizado</span>
+            </div>
+            <p class="item-historial__meta">04.09.2026 • Centro</p>
+          </li>
+        </ul>
+      </div>
+    </aside>
+
+  </div>
+
+</body>
+</html>
