@@ -1,0 +1,299 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--fuente);
+  color: var(--color-texto);
+  background-color: var(--color-fondo-app);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+input,
+button {
+  font-family: inherit;
+}
+
+/* =========================================
+   BARRA SUPERIOR
+   ========================================= */
+.barra-superior {
+  height: 64px;
+  background-color: var(--color-blanco);
+  border-bottom: 1px solid var(--color-borde);
+  padding: 0 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.marca__punto {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: var(--color-verde);
+}
+
+.marca__nombre {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--color-verde);
+}
+
+.buscador {
+  flex: 1;
+  max-width: 340px;
+  background-color: var(--color-gris-claro);
+  border-radius: var(--radio-boton);
+  padding: 7px 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.buscador__icono {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background-color: var(--color-verde);
+  flex-shrink: 0;
+}
+
+.buscador__input {
+  width: 100%;
+  border: none;
+  background: transparent;
+  font-size: 0.84rem;
+  color: var(--color-texto);
+}
+
+.buscador__input:focus {
+  outline: none;
+}
+
+.acciones-usuario {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.acciones-usuario__icono {
+  font-size: 0.98rem;
+  color: var(--color-verde);
+}
+
+.perfil-mini {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-left: 14px;
+  border-left: 1px solid var(--color-borde);
+}
+
+.perfil-mini__avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: var(--color-verde-suave);
+}
+
+.perfil-mini__nombre {
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+/* =========================================
+   LISTADO DE BURBUJAS
+   ========================================= */
+.contenedor-burbujas {
+  flex: 1;
+  max-width: 1120px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.encabezado-seccion {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.encabezado-seccion__titulo {
+  font-size: 1.45rem;
+  font-weight: 700;
+}
+
+.encabezado-seccion__subtitulo {
+  font-size: 0.86rem;
+  color: var(--color-gris);
+  margin-top: 4px;
+}
+
+.encabezado-seccion__acciones {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.grilla-burbujas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.tarjeta-burbuja {
+  width: calc(50% - 10px);
+  min-width: 290px;
+  background-color: var(--color-blanco);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio-caja);
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.tarjeta-burbuja__superior {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.tarjeta-burbuja__identidad {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.tarjeta-burbuja__sigla {
+  width: 42px;
+  height: 42px;
+  border-radius: 11px;
+  background-color: var(--color-verde-suave);
+  color: var(--color-verde);
+  font-size: 0.92rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.tarjeta-burbuja__nombre {
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.tarjeta-burbuja__meta {
+  font-size: 0.76rem;
+  color: var(--color-gris);
+  margin-top: 2px;
+}
+
+.tarjeta-burbuja__iconos {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.icono-accion {
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  background-color: var(--color-gris-claro);
+  color: var(--color-gris);
+  font-size: 0.8rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icono-accion:hover {
+  color: var(--color-texto);
+}
+
+.icono-accion--salir:hover {
+  color: var(--color-rojo);
+  background-color: var(--color-rojo-fondo);
+}
+
+.tarjeta-burbuja__descripcion {
+  font-size: 0.84rem;
+  color: var(--color-gris);
+  line-height: 1.45;
+}
+
+.tarjeta-burbuja__pie {
+  margin-top: auto;
+  padding-top: 6px;
+}
+
+/* =========================================
+   BOTONES
+   ========================================= */
+.boton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 9px 18px;
+  border-radius: var(--radio-boton);
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.boton--primario {
+  background-color: var(--color-verde);
+  color: var(--color-blanco);
+  border: 1px solid var(--color-verde);
+}
+
+.boton--primario:hover {
+  background-color: var(--color-verde-oscuro);
+  border-color: var(--color-verde-oscuro);
+}
+
+.boton--secundario {
+  background-color: var(--color-blanco);
+  color: var(--color-verde);
+  border: 1.5px solid var(--color-verde);
+}
+
+.boton--secundario:hover {
+  background-color: var(--color-gris-claro);
+}
+
+.boton--claro {
+  width: 100%;
+  background-color: var(--color-gris-claro);
+  color: var(--color-texto);
+  border: 1px solid var(--color-borde);
+}
+
+.boton--claro:hover {
+  background-color: var(--color-verde-suave);
+  border-color: var(--color-verde);
+}

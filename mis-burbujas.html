@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CuadraYa! — Mis burbujas</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="css/mis-burbujas.css">
+</head>
+<body>
+
+  <!-- Barra superior -->
+  <header class="barra-superior">
+    <a class="marca" href="burbuja.html">
+      <span class="marca__punto"></span>
+      <span class="marca__nombre">Burbujas</span>
+    </a>
+
+    <div class="buscador">
+      <span class="buscador__icono" aria-hidden="true"></span>
+      <input class="buscador__input" type="search" placeholder="Buscar amigos, planes, burbujas..." aria-label="Buscar amigos, planes o burbujas">
+    </div>
+
+    <div class="acciones-usuario">
+      <a class="acciones-usuario__icono" href="burbuja.html#pestana-notificaciones" title="Notificaciones" aria-label="Notificaciones">🔔</a>
+      <a class="acciones-usuario__icono" href="burbuja.html#pestana-chat" title="Chat" aria-label="Chat">💬</a>
+
+      <div class="perfil-mini">
+        <span class="perfil-mini__avatar"></span>
+        <span class="perfil-mini__nombre">Juanes</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Contenido principal -->
+  <main class="contenedor-burbujas">
+    <header class="encabezado-seccion">
+      <div class="encabezado-seccion__texto">
+        <h1 class="encabezado-seccion__titulo">Mis burbujas</h1>
+        <p class="encabezado-seccion__subtitulo">Administra tus grupos y entra a coordinar planes o disponibilidad.</p>
+      </div>
+
+      <div class="encabezado-seccion__acciones">
+        <a class="boton boton--secundario" href="unirse-burbuja.html">Unirme</a>
+        <a class="boton boton--primario" href="crear-burbuja.html">+ Nueva burbuja</a>
+      </div>
+    </header>
+
+    <section class="grilla-burbujas" aria-label="Listado de burbujas">
+      <article class="tarjeta-burbuja">
+        <div class="tarjeta-burbuja__superior">
+          <div class="tarjeta-burbuja__identidad">
+            <span class="tarjeta-burbuja__sigla">70</span>
+            <div>
+              <h2 class="tarjeta-burbuja__nombre">Los chicos de los 70s</h2>
+              <p class="tarjeta-burbuja__meta">4 integrantes • Código 3381732</p>
+            </div>
+          </div>
+
+          <div class="tarjeta-burbuja__iconos">
+            <a class="icono-accion" href="crear-burbuja.html" title="Editar burbuja" aria-label="Editar burbuja">✎</a>
+            <a class="icono-accion icono-accion--salir" href="inicio.html" title="Salir de la burbuja" aria-label="Salir de la burbuja">✕</a>
+          </div>
+        </div>
+
+        <p class="tarjeta-burbuja__descripcion">
+          Parche fijo para cuadrar comidas, tardes de charla y planes de fin de semana sin rodeos.
+        </p>
+
+        <div class="tarjeta-burbuja__pie">
+          <a class="boton boton--claro" href="burbuja.html">Abrir burbuja</a>
+        </div>
+      </article>
+
+      <article class="tarjeta-burbuja">
+        <div class="tarjeta-burbuja__superior">
+          <div class="tarjeta-burbuja__identidad">
+            <span class="tarjeta-burbuja__sigla">MS</span>
+            <div>
+              <h2 class="tarjeta-burbuja__nombre">Martes and Soda</h2>
+              <p class="tarjeta-burbuja__meta">6 integrantes • Código 9041285</p>
+            </div>
+          </div>
+
+          <div class="tarjeta-burbuja__iconos">
+            <a class="icono-accion" href="crear-burbuja.html" title="Editar burbuja" aria-label="Editar burbuja">✎</a>
+            <a class="icono-accion icono-accion--salir" href="inicio.html" title="Salir de la burbuja" aria-label="Salir de la burbuja">✕</a>
+          </div>
+        </div>
+
+        <p class="tarjeta-burbuja__descripcion">
+          Encuentros entre semana para tomar algo, desconectar y coordinar salidas rápidas.
+        </p>
+
+        <div class="tarjeta-burbuja__pie">
+          <a class="boton boton--claro" href="burbuja.html">Abrir burbuja</a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+</body>
+</html>

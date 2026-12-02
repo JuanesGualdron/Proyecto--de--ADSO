@@ -456,6 +456,15 @@ button {
   color: var(--color-gris);
 }
 
+.tarjeta-resumen--enlace {
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.tarjeta-resumen--enlace:hover {
+  border-color: var(--color-verde);
+  background-color: var(--color-gris-claro);
+}
+
 /* =========================================
    PANEL LATERAL DERECHO (PESTAÑAS)
    ========================================= */

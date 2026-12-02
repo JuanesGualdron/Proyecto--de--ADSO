@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CuadraYa! — Cine en casa de Juan</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="css/plan.css">
+</head>
+<body>
+
+  <!-- Barra superior -->
+  <header class="barra-superior">
+    <a class="marca" href="inicio.html">
+      <span class="marca__punto"></span>
+      <span class="marca__nombre">Burbujas</span>
+    </a>
+
+    <div class="buscador">
+      <span class="buscador__icono" aria-hidden="true"></span>
+      <input class="buscador__input" type="search" placeholder="Buscar amigos, planes, burbujas..." aria-label="Buscar amigos, planes o burbujas">
+    </div>
+
+    <div class="acciones-usuario">
+      <a class="acciones-usuario__icono" href="burbuja.html#pestana-notificaciones" title="Notificaciones" aria-label="Notificaciones">🔔</a>
+      <a class="acciones-usuario__icono" href="burbuja.html#pestana-chat" title="Chat" aria-label="Chat">💬</a>
+
+      <div class="perfil-mini">
+        <span class="perfil-mini__avatar"></span>
+        <span class="perfil-mini__nombre">Juanes</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Contenido principal -->
+  <main class="contenedor-plan">
+    <div class="fila-volver">
+      <a class="enlace-volver" href="burbuja.html">← Volver a la burbuja</a>
+    </div>
+
+    <div class="columnas-plan">
+      <!-- Columna principal: Detalle del plan + Comentarios -->
+      <section class="columna-principal" aria-label="Información del plan">
+        <article class="tarjeta-detalle">
+          <h1 class="tarjeta-detalle__titulo">Pizza & Polas en casa de Clara</h1>
+          <p class="tarjeta-detalle__subtitulo">Plan organizado en Los chicos de los 70s</p>
+
+          <ul class="lista-datos">
+            <li class="dato-item">
+              <span class="dato-item__icono" aria-hidden="true">📅</span>
+              <span class="dato-item__texto">Viernes 18 de Septiembre • 7:00 PM</span>
+            </li>
+            <li class="dato-item">
+              <span class="dato-item__icono" aria-hidden="true">📍</span>
+              <span class="dato-item__texto">Casa de Clara — Cabecera</span>
+            </li>
+            <li class="dato-item">
+              <span class="dato-item__icono" aria-hidden="true">📝</span>
+              <span class="dato-item__texto">Llevar pizza o bebidas; traer un plato para compartir.</span>
+            </li>
+          </ul>
+        </article>
+
+        <section class="tarjeta-comentarios" aria-label="Comentarios del plan">
+          <h2 class="tarjeta-comentarios__titulo">Comentarios</h2>
+
+          <div class="comentario">
+            <span class="comentario__avatar" aria-hidden="true"></span>
+            <div class="comentario__cuerpo">
+              <p class="comentario__autor">Clara_M</p>
+              <p class="comentario__texto">Yo llevo gaseosas y un paquete de snacks.</p>
+            </div>
+          </div>
+
+          <div class="comentario">
+            <span class="comentario__avatar" aria-hidden="true"></span>
+            <div class="comentario__cuerpo">
+              <p class="comentario__autor">Santi_98</p>
+              <p class="comentario__texto">Confirmo asistencia, salgo temprano ese día.</p>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <!-- Columna lateral: Asistencia + Confirmados -->
+      <aside class="columna-lateral" aria-label="Confirmación de asistencia">
+        <section class="tarjeta-lateral">
+          <h2 class="tarjeta-lateral__titulo">¿Vas a ir?</h2>
+
+          <form class="opciones-respuesta" action="#" method="get">
+            <label class="opcion-respuesta">
+              <input class="opcion-respuesta__radio" type="radio" name="respuesta" value="voy" checked>
+              <span class="opcion-respuesta__caja">✓ Voy</span>
+            </label>
+
+            <label class="opcion-respuesta">
+              <input class="opcion-respuesta__radio" type="radio" name="respuesta" value="tal-vez">
+              <span class="opcion-respuesta__caja">? Tal vez</span>
+            </label>
+
+            <label class="opcion-respuesta">
+              <input class="opcion-respuesta__radio" type="radio" name="respuesta" value="no-voy">
+              <span class="opcion-respuesta__caja">✕ No voy</span>
+            </label>
+          </form>
+        </section>
+
+        <section class="tarjeta-lateral">
+          <h2 class="tarjeta-lateral__titulo">Quiénes van (3)</h2>
+
+          <ul class="lista-asistentes">
+            <li class="asistente">
+              <span class="asistente__avatar" aria-hidden="true"></span>
+              <span class="asistente__nombre">Juanes (Tú)</span>
+            </li>
+            <li class="asistente">
+              <span class="asistente__avatar" aria-hidden="true"></span>
+              <span class="asistente__nombre">Clara_M</span>
+            </li>
+            <li class="asistente">
+              <span class="asistente__avatar" aria-hidden="true"></span>
+              <span class="asistente__nombre">Santi_98</span>
+            </li>
+          </ul>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+</body>
+</html>
