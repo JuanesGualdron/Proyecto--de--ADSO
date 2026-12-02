@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CuadraYa! — Unirme a una burbuja</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="css/unirse-burbuja.css">
+</head>
+<body>
+
+  <!-- Barra superior -->
+  <header class="barra-superior">
+    <a class="marca" href="inicio.html">
+      <span class="marca__punto"></span>
+      <span class="marca__nombre">Burbujas</span>
+    </a>
+
+    <div class="acciones-usuario">
+      <button class="acciones-usuario__icono" type="button" title="Notificaciones" aria-label="Notificaciones">🔔</button>
+      <button class="acciones-usuario__icono" type="button" title="Mensajes" aria-label="Mensajes">💬</button>
+
+      <div class="perfil-mini">
+        <span class="perfil-mini__avatar"></span>
+        <span class="perfil-mini__nombre">Juanes</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Zona principal -->
+  <main class="zona-union">
+    <section class="tarjeta-union">
+      <header class="tarjeta-union__encabezado">
+        <h1 class="tarjeta-union__titulo">Unirme a una burbuja</h1>
+        <p class="tarjeta-union__subtitulo">
+          Ingresa el código de invitación que te compartieron para entrar al grupo.
+        </p>
+      </header>
+
+      <form class="formulario-union" action="inicio.html" method="get">
+        <div class="campo">
+          <label class="campo__etiqueta" for="codigo-burbuja">Código de la burbuja</label>
+          <input
+            class="campo__input campo__input--codigo"
+            type="text"
+            id="codigo-burbuja"
+            name="codigo"
+            placeholder="Ej. 3381732"
+            maxlength="12"
+            required
+          >
+        </div>
+
+        <div class="caja-qr-info">
+          <div class="caja-qr-info__icono" aria-hidden="true">⊞</div>
+          <div class="caja-qr-info__texto">
+            <p class="caja-qr-info__titulo">¿Te mostraron un código QR?</p>
+            <p class="caja-qr-info__detalle">
+              Escanéalo con la cámara de tu dispositivo para abrir el enlace directo a la burbuja.
+            </p>
+          </div>
+        </div>
+
+        <div class="formulario-union__acciones">
+          <button class="boton boton--primario" type="submit">Unirme ahora</button>
+          <a class="enlace-volver" href="inicio.html">Cancelar y volver</a>
+        </div>
+      </form>
+    </section>
+  </main>
+
+</body>
+</html>

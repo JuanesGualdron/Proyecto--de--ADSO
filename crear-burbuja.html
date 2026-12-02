@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CuadraYa! — Nueva burbuja</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="css/crear-burbuja.css">
+</head>
+<body>
+
+  <!-- Barra superior -->
+  <header class="barra-superior">
+    <a class="marca" href="inicio.html">
+      <span class="marca__punto"></span>
+      <span class="marca__nombre">Burbujas</span>
+    </a>
+
+    <div class="acciones-usuario">
+      <button class="acciones-usuario__icono" type="button" title="Notificaciones" aria-label="Notificaciones">🔔</button>
+      <button class="acciones-usuario__icono" type="button" title="Mensajes" aria-label="Mensajes">💬</button>
+
+      <div class="perfil-mini">
+        <span class="perfil-mini__avatar"></span>
+        <span class="perfil-mini__nombre">Juanes</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Zona principal -->
+  <main class="zona-formulario">
+    <section class="tarjeta-burbuja">
+      <header class="tarjeta-burbuja__encabezado">
+        <h1 class="tarjeta-burbuja__titulo">Nueva burbuja</h1>
+        <p class="tarjeta-burbuja__subtitulo">
+          Crea un espacio compartido para organizar planes con tu grupo o evento.
+        </p>
+      </header>
+
+      <form class="formulario-burbuja" action="inicio.html" method="get">
+        <div class="campo">
+          <label class="campo__etiqueta" for="nombre-burbuja">Nombre de la burbuja</label>
+          <input
+            class="campo__input"
+            type="text"
+            id="nombre-burbuja"
+            name="nombre"
+            placeholder="Ej. Los de siempre, Parche SENA..."
+            required
+          >
+        </div>
+
+        <div class="campo">
+          <label class="campo__etiqueta" for="descripcion-burbuja">Descripción corta</label>
+          <textarea
+            class="campo__textarea"
+            id="descripcion-burbuja"
+            name="descripcion"
+            rows="3"
+            placeholder="¿De qué trata este grupo o qué planes suelen cuadrar?"
+          ></textarea>
+        </div>
+
+        <!-- Selector desplegable nativo con 10 íconos simples -->
+        <div class="campo">
+          <span class="campo__etiqueta">Ícono de la burbuja</span>
+
+          <details class="selector-icono">
+            <summary class="selector-icono__disparador">
+              <span class="selector-icono__preview">🫧</span>
+              <span class="selector-icono__texto">Elegir un ícono para la burbuja</span>
+              <span class="selector-icono__flecha" aria-hidden="true">▾</span>
+            </summary>
+
+            <div class="selector-icono__ventana">
+              <p class="selector-icono__ayuda">Selecciona un ícono simple:</p>
+
+              <div class="selector-icono__grilla">
+                <label class="opcion-icono">
+                  <input class="opcion-icono__radio" type="radio" name="icono" value="burbuja" checked>
+                  <span class="opcion-icono__caja" title="Burbuja">🫧</span>
+                </label>
+
+                <label class="opcion-icono">
+                  <input class="opcion-icono__radio" type="radio" name="icono" value="cafe">
+                  <span class="opcion-icono__caja" title="Café">☕</span>
+                </label>
+
+                <label class="opcion-icono">
+                  <input class="opcion-icono__radio" type="radio" name="icono" value="balon">
+                  <span class="opcion-icono__caja" title="Deporte">⚽</span>
+                </label>
+
+                <label class="opcion-icono">
+                  <input class="opcion-icono__radio" type="radio" name="icono" value="estudio">
+                  <span class="opcion-icono__caja" title="Estudio">📚</span>
+                </label>
+
+                <label class="opcion-icono">
+                  <input class="opcion-icono__radio" type="radio" name="icono" value="comida">
+                  <span class="opcion-icono__caja" title="Comida">🍕</span>
+                </label>
+
+                <label class="opcion-icono">
+                  <input class="opcion-icono__radio" type="radio" name="icono" value="viaje">
+                  <span class="opcion-icono__caja" title="Viaje">✈️</span>
+                </label>
+
+                <label class="opcion-icono">
+                  <input class="opcion-icono__radio" type="radio" name="icono" value="juegos">
+                  <span class="opcion-icono__caja" title="Juegos">🎮</span>
+                </label>
+
+                <label class="opcion-icono">
+                  <input class="opcion-icono__radio" type="radio" name="icono" value="musica">
+                  <span class="opcion-icono__caja" title="Música">🎵</span>
+                </label>
+
+                <label class="opcion-icono">
+                  <input class="opcion-icono__radio" type="radio" name="icono" value="fuego">
+                  <span class="opcion-icono__caja" title="Parche">🔥</span>
+                </label>
+
+                <label class="opcion-icono">
+                  <input class="opcion-icono__radio" type="radio" name="icono" value="calendario">
+                  <span class="opcion-icono__caja" title="Evento">📅</span>
+                </label>
+              </div>
+            </div>
+          </details>
+        </div>
+
+        <div class="formulario-burbuja__acciones">
+          <button class="boton boton--primario" type="submit">Crear burbuja</button>
+          <a class="enlace-volver" href="inicio.html">Cancelar y volver</a>
+        </div>
+      </form>
+    </section>
+  </main>
+
+</body>
+</html>

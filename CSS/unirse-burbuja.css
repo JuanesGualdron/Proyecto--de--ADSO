@@ -1,0 +1,248 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--fuente);
+  color: var(--color-texto);
+  background-color: var(--color-fondo-app);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+input,
+button {
+  font-family: inherit;
+}
+
+/* =========================================
+   BARRA SUPERIOR
+   ========================================= */
+.barra-superior {
+  height: 68px;
+  background-color: var(--color-blanco);
+  border-bottom: 1px solid var(--color-borde);
+  padding: 0 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.marca__punto {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background-color: var(--color-verde);
+}
+
+.marca__nombre {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--color-verde);
+}
+
+.acciones-usuario {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.acciones-usuario__icono {
+  background: none;
+  border: none;
+  font-size: 1rem;
+  color: var(--color-verde);
+  cursor: pointer;
+}
+
+.perfil-mini {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-left: 16px;
+  border-left: 1px solid var(--color-borde);
+}
+
+.perfil-mini__avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: var(--color-verde-suave);
+}
+
+.perfil-mini__nombre {
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+/* =========================================
+   TARJETA CENTRAL DE UNIÓN
+   ========================================= */
+.zona-union {
+  flex: 1;
+  padding: 40px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tarjeta-union {
+  width: 100%;
+  max-width: 460px;
+  background-color: var(--color-blanco);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio-caja);
+  padding: 40px 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.tarjeta-union__encabezado {
+  text-align: center;
+}
+
+.tarjeta-union__titulo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.tarjeta-union__subtitulo {
+  font-size: 0.86rem;
+  color: var(--color-gris);
+  line-height: 1.45;
+}
+
+.formulario-union {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.campo__etiqueta {
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.campo__input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio-campo);
+  font-size: 0.95rem;
+  color: var(--color-texto);
+  background-color: var(--color-blanco);
+}
+
+.campo__input--codigo {
+  text-align: center;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.campo__input:focus {
+  outline: none;
+  border-color: var(--color-verde);
+}
+
+/* =========================================
+   BLOQUE INFORMATIVO QR
+   ========================================= */
+.caja-qr-info {
+  background-color: var(--color-fondo-app);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio-campo);
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.caja-qr-info__icono {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background-color: var(--color-blanco);
+  border: 1px solid var(--color-borde);
+  color: var(--color-verde);
+  font-size: 1.3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.caja-qr-info__titulo {
+  font-size: 0.84rem;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.caja-qr-info__detalle {
+  font-size: 0.78rem;
+  color: var(--color-gris);
+  line-height: 1.4;
+}
+
+/* =========================================
+   BOTONES Y ENLACES
+   ========================================= */
+.formulario-union__acciones {
+  margin-top: 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.boton {
+  width: 100%;
+  padding: 12px 20px;
+  border-radius: var(--radio-boton);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+}
+
+.boton--primario {
+  background-color: var(--color-verde);
+  color: var(--color-blanco);
+}
+
+.boton--primario:hover {
+  background-color: var(--color-verde-oscuro);
+}
+
+.enlace-volver {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--color-gris);
+}
+
+.enlace-volver:hover {
+  color: var(--color-texto);
+  text-decoration: underline;
+}
